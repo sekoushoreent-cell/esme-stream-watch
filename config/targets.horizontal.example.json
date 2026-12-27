@@ -1,0 +1,1 @@
+{"targets":[{"name":"youtube","enabled":false,"base_url":"rtmps://REPLACE_WITH_YOUR_PROVIDER_INGEST","keychain_service":"io.esme.streamwatch.horizontal.key"}]}

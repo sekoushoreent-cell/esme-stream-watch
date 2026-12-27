@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "version": 1,
+  "mode": "OBSERVE",
+  "desired": "STOPPED",
+  "productionApproved": false,
+  "channel": "REPLACE_WITH_YOUR_CHANNEL_ID",
+  "seedBroadcast": null,
+  "visibility": "unlisted",
+  "title": "Your broadcast title",
+  "description": "Your broadcast description",
+  "thumbnail": null,
+  "intervalSeconds": 120,
+  "confirmations": 3,
+  "maxCreatesPerDay": 3,
+  "apiCallsPerDay": 1000,
+  "feeds": [
+    {"id":"horizontal","label":"io.esme.streamwatch.horizontal","port":18877,"publisher":"youtube","stream":"REPLACE_WITH_YOUR_HORIZONTAL_STREAM_ID","production":false}
+  ],
+  "watchFeeds": [
+    {"id":"horizontal","label":"io.esme.streamwatch.horizontal","port":18877,"publisher":"youtube","stream":"REPLACE_WITH_YOUR_HORIZONTAL_STREAM_ID","production":false},
+    {"id":"vertical","label":"io.esme.streamwatch.vertical","port":18878,"publisher":"youtube_vertical","stream":"REPLACE_WITH_YOUR_VERTICAL_STREAM_ID","production":false}
+  ]
+}
